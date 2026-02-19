@@ -1,0 +1,10 @@
+[package]
+name = "udp-fuzzer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arbitrary = { version = "1.0", features = ["derive"] }
+rand = "0.8"
+tempfile = "3"
+vcd = "0.7"
